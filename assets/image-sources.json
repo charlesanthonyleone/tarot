@@ -1,0 +1,470 @@
+[
+  {
+    "id": "major-00",
+    "file": "File:RWS_Tarot_00_Fool.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_00_Fool.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-01",
+    "file": "File:RWS_Tarot_01_Magician.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_01_Magician.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-02",
+    "file": "File:RWS_Tarot_02_High_Priestess.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_02_High_Priestess.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-03",
+    "file": "File:RWS_Tarot_03_Empress.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_03_Empress.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-04",
+    "file": "File:RWS_Tarot_04_Emperor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-05",
+    "file": "File:RWS_Tarot_05_Hierophant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-06",
+    "file": "File:RWS_Tarot_06_Lovers.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_06_Lovers.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-07",
+    "file": "File:RWS_Tarot_07_Chariot.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-08",
+    "file": "File:RWS_Tarot_08_Strength.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-09",
+    "file": "File:RWS_Tarot_09_Hermit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-10",
+    "file": "File:RWS_Tarot_10_Wheel_of_Fortune.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_10_Wheel_of_Fortune.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-11",
+    "file": "File:RWS_Tarot_11_Justice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-12",
+    "file": "File:RWS_Tarot_12_Hanged_Man.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-13",
+    "file": "File:RWS_Tarot_13_Death.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_13_Death.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-14",
+    "file": "File:RWS_Tarot_14_Temperance.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-15",
+    "file": "File:RWS_Tarot_15_Devil.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-16",
+    "file": "File:RWS_Tarot_16_Tower.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_16_Tower.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-17",
+    "file": "File:RWS_Tarot_17_Star.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_17_Star.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-18",
+    "file": "File:RWS_Tarot_18_Moon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-19",
+    "file": "File:RWS_Tarot_19_Sun.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_19_Sun.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-20",
+    "file": "File:RWS_Tarot_20_Judgement.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_20_Judgement.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "major-21",
+    "file": "File:RWS_Tarot_21_World.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_21_World.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-01",
+    "file": "File:Wands01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands01.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-02",
+    "file": "File:Wands02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands02.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-03",
+    "file": "File:Wands03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands03.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-04",
+    "file": "File:Wands04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands04.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-05",
+    "file": "File:Wands05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands05.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-06",
+    "file": "File:Wands06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands06.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-07",
+    "file": "File:Wands07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands07.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-08",
+    "file": "File:Wands08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands08.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-09",
+    "file": "File:Wands09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands09.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-10",
+    "file": "File:Wands10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands10.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-11",
+    "file": "File:Wands11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands11.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-12",
+    "file": "File:Wands12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands12.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-13",
+    "file": "File:Wands13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands13.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "wands-14",
+    "file": "File:Wands14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands14.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-01",
+    "file": "File:Cups01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups01.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-02",
+    "file": "File:Cups02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups02.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-03",
+    "file": "File:Cups03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups03.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-04",
+    "file": "File:Cups04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups04.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-05",
+    "file": "File:Cups05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups05.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-06",
+    "file": "File:Cups06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups06.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-07",
+    "file": "File:Cups07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups07.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-08",
+    "file": "File:Cups08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups08.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-09",
+    "file": "File:Cups09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups09.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-10",
+    "file": "File:Cups10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups10.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-11",
+    "file": "File:Cups11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups11.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-12",
+    "file": "File:Cups12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups12.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-13",
+    "file": "File:Cups13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups13.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "cups-14",
+    "file": "File:Cups14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups14.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-01",
+    "file": "File:Swords01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords01.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-02",
+    "file": "File:Swords02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords02.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-03",
+    "file": "File:Swords03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords03.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-04",
+    "file": "File:Swords04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords04.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-05",
+    "file": "File:Swords05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords05.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-06",
+    "file": "File:Swords06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords06.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-07",
+    "file": "File:Swords07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords07.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-08",
+    "file": "File:Swords08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords08.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-09",
+    "file": "File:Swords09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords09.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-10",
+    "file": "File:Swords10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords10.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-11",
+    "file": "File:Swords11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords11.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-12",
+    "file": "File:Swords12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords12.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-13",
+    "file": "File:Swords13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords13.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "swords-14",
+    "file": "File:Swords14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords14.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-01",
+    "file": "File:Pents01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents01.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-02",
+    "file": "File:Pents02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents02.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-03",
+    "file": "File:Pents03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents03.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-04",
+    "file": "File:Pents04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents04.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-05",
+    "file": "File:Pents05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents05.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-06",
+    "file": "File:Pents06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents06.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-07",
+    "file": "File:Pents07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents07.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-08",
+    "file": "File:Pents08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents08.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-09",
+    "file": "File:Pents09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents09.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-10",
+    "file": "File:Pents10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents10.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-11",
+    "file": "File:Pents11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents11.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-12",
+    "file": "File:Pents12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents12.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-13",
+    "file": "File:Pents13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents13.jpg",
+    "license": "Public domain"
+  },
+  {
+    "id": "pentacles-14",
+    "file": "File:Pents14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents14.jpg",
+    "license": "Public domain"
+  }
+]

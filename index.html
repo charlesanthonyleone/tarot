@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ars Arcana — The Rider–Waite–Smith Tarot</title>
+<meta name="description" content="A traditional tarot reading with all 78 cards of the 1909 Rider–Waite–Smith deck. Draw a daily card, past–present–future, or the ten-card Celtic Cross.">
+<meta name="theme-color" content="#10090b">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="cards.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="atmosphere" aria-hidden="true"><div class="smoke s1"></div><div class="smoke s2"></div><div class="smoke s3"></div><canvas id="particles"></canvas></div>
+
+<header class="site-header">
+ <a class="brand" href="#top" aria-label="Ars Arcana home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M30 10a15 15 0 1 0 0 28 13 13 0 0 1 0-28Z"/><path d="M34 17l1.5 4.5L40 23l-4.5 1.5L34 29l-1.5-4.5L28 23l4.5-1.5Z"/></svg><span>ARS ARCANA</span></a>
+ <nav aria-label="Main navigation"><a href="#spreads">Read the Cards</a><a href="#library">The Deck</a><a href="#guide">The Tradition</a></nav>
+</header>
+
+<main id="top">
+<section class="hero section" aria-labelledby="hero-title">
+ <div class="hero-copy">
+  <p class="eyebrow"><span></span> The Rider–Waite–Smith Tarot · 1909</p>
+  <h1 id="hero-title">What is written<br>in the <em>cards?</em></h1>
+  <p class="hero-lead">Seventy-eight cards. Four elements. A thousand symbols drawn by Pamela Colman Smith. Bring a question to the table and read what the cards reveal.</p>
+  <div class="hero-actions"><a class="btn primary" href="#spreads">Begin a Reading <span aria-hidden="true">↓</span></a><a class="btn secondary" href="#library">Explore the Deck</a></div>
+  <dl class="hero-facts"><div><dt>22</dt><dd>Major Arcana</dd></div><div><dt>56</dt><dd>Minor Arcana</dd></div><div><dt>3</dt><dd>Traditional Spreads</dd></div></dl>
+ </div>
+ <div class="hero-art" aria-hidden="true">
+  <svg class="astrolabe" viewBox="0 0 600 600" id="astrolabe"></svg>
+  <div class="hero-card hc-left"><img src="assets/cards/major-18.webp" alt="" width="500" height="864"></div>
+  <div class="hero-card hc-right"><img src="assets/cards/major-17.webp" alt="" width="500" height="864"></div>
+  <div class="hero-card hc-center"><img src="assets/cards/major-02.webp" alt="" width="500" height="864"></div>
+ </div>
+</section>
+
+<section class="section spreads-section" id="spreads" aria-labelledby="spreads-title">
+ <div class="section-head"><div><p class="eyebrow">I · The Consultation</p><h2 id="spreads-title">Choose Your Spread</h2></div><p>Settle on a question before you touch the deck. An open question—what should I understand, or how may I act—invites a richer answer than yes or no.</p></div>
+ <div class="spread-options" role="radiogroup" aria-label="Choose a tarot spread">
+  <button class="spread-option" role="radio" aria-checked="false" data-spread="single" tabindex="-1">
+   <span class="spread-diagram d-single" aria-hidden="true"><i></i></span>
+   <span class="spread-text"><span class="count">One card</span><strong>The Daily Draw</strong><span>A single card to guide your attention through the day. Your card is kept until midnight.</span></span><span class="radio-mark" aria-hidden="true"></span>
+  </button>
+  <button class="spread-option" role="radio" aria-checked="true" data-spread="three">
+   <span class="spread-diagram d-three" aria-hidden="true"><i></i><i></i><i></i></span>
+   <span class="spread-text"><span class="count">Three cards</span><strong>Past, Present, Future</strong><span>Trace the roots of a situation, understand its present state, and see where the current course leads.</span></span><span class="radio-mark" aria-hidden="true"></span>
+  </button>
+  <button class="spread-option" role="radio" aria-checked="false" data-spread="celtic" tabindex="-1">
+   <span class="spread-diagram d-celtic" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i><i class="c7"></i><i class="c8"></i><i class="c9"></i><i class="c10"></i></span>
+   <span class="spread-text"><span class="count">Ten cards</span><strong>The Celtic Cross</strong><span>Waite’s comprehensive reading: the heart of the matter, its hidden influences, and its culmination.</span></span><span class="radio-mark" aria-hidden="true"></span>
+  </button>
+ </div>
+
+ <div class="consultation">
+  <div class="question-field"><label for="question">Your question or intention <span>(optional)</span></label><input id="question" type="text" maxlength="240" placeholder="What would you like to understand?" autocomplete="off"></div>
+  <div class="options">
+   <label class="toggle-row"><input type="checkbox" id="reversals" checked><span class="switch" aria-hidden="true"></span><span><strong>Reversed cards</strong><small>Each card has an even chance of appearing reversed</small></span></label>
+   <label class="significator" id="significator-wrap" hidden><span>Significator <small>(optional)</small></span><select id="significator"><option value="">None — use all 78 cards</option></select></label>
+  </div>
+  <button class="btn primary shuffle-btn" id="shuffle">Shuffle the Deck</button>
+ </div>
+ <p class="daily-note" id="daily-note" hidden></p>
+</section>
+
+<section class="section table-section" id="table" aria-labelledby="table-title" hidden>
+ <div class="section-head"><div><p class="eyebrow">II · The Reading Table</p><h2 id="table-title">The Cards Are Laid</h2></div><p id="table-question"></p></div>
+ <div class="velvet-table">
+  <div class="table-top"><span id="table-spread"></span><span id="deck-count">78 cards remaining</span></div>
+  <div id="preparation" class="preparation" hidden>
+   <div class="deck-stage" id="deck-stage" aria-hidden="true">
+    <img class="pile p1" src="assets/card-back.svg" alt=""><img class="pile p2" src="assets/card-back.svg" alt=""><img class="pile p3" src="assets/card-back.svg" alt=""><img class="pile p4" src="assets/card-back.svg" alt=""><img class="pile p5" src="assets/card-back.svg" alt="">
+   </div>
+   <h3 id="prep-title">The deck is shuffled</h3>
+   <p id="prep-text">Cut the deck if you wish, then lay out your cards.</p>
+   <div class="cut-controls">
+    <label for="cut-range">Cut after <output id="cut-output" for="cut-range">39</output> cards</label>
+    <input type="range" id="cut-range" min="1" max="77" value="39">
+    <button class="btn secondary" id="cut">Cut the Deck</button>
+   </div>
+   <p class="cut-status" id="cut-status" aria-live="polite"></p>
+   <div class="prep-actions">
+    <button class="btn primary" id="deal">Lay Out the Cards</button>
+    <button class="btn secondary" id="manual">Draw Cards by Hand</button>
+    <button class="btn ghost" id="reshuffle">Shuffle Again</button>
+   </div>
+   <div id="hand-draw" hidden>
+    <h3 id="hand-title">Choose your first card</h3>
+    <p>Select any face-down card. Each card you choose leaves the deck and takes the next position in the spread.</p>
+    <div class="hand-grid" id="hand-grid"></div>
+   </div>
+  </div>
+  <div id="spread-area" hidden>
+   <div class="significator-display" id="significator-display" hidden></div>
+   <div id="board" class="board"></div>
+   <div class="table-controls">
+    <p id="status" role="status" aria-live="polite"></p>
+    <div>
+     <button class="btn secondary" id="skip" hidden>Reveal All Cards</button>
+     <a class="btn primary" id="to-reading" href="#reading" hidden>Read the Interpretation <span aria-hidden="true">↓</span></a>
+     <button class="btn ghost" id="new-reading" hidden>New Reading</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section reading-section" id="reading" aria-labelledby="reading-title" hidden>
+ <div class="section-head"><div><p class="eyebrow">III · The Interpretation</p><h2 id="reading-title">The Meaning of Your Reading</h2></div><p id="reading-intro"></p></div>
+ <div id="death-note" class="death-note" hidden></div>
+ <h3 class="subhead">Patterns Across the Spread</h3>
+ <div class="stats" id="stats"></div>
+ <div class="patterns" id="patterns"></div>
+ <h3 class="subhead">Card by Card</h3>
+ <div class="interpretations" id="interpretations"></div>
+ <div class="reading-end">
+  <div><h3>A Final Word</h3><p id="synthesis"></p></div>
+  <div class="end-actions">
+   <button class="btn secondary" id="clarify">Draw a Clarifying Card</button>
+   <button class="btn secondary" id="download">Save Reading as Text</button>
+   <button class="btn primary" id="again">Begin Another Reading</button>
+   <p class="small" id="clarify-note"></p>
+  </div>
+ </div>
+</section>
+
+<section class="section library-section" id="library" aria-labelledby="library-title">
+ <div class="section-head"><div><p class="eyebrow">IV · The Complete Deck</p><h2 id="library-title">The Seventy-Eight Cards</h2></div><p>Open any card to study its upright and reversed meanings, elemental nature, astrological correspondence, and place in Waite’s original text.</p></div>
+ <div class="library-tools">
+  <div class="filters" role="group" aria-label="Filter cards">
+   <button class="filter active" data-filter="all" aria-pressed="true">All Cards <span>78</span></button>
+   <button class="filter" data-filter="major" aria-pressed="false">Major Arcana <span>22</span></button>
+   <button class="filter" data-filter="wands" aria-pressed="false">Wands <span>14</span></button>
+   <button class="filter" data-filter="cups" aria-pressed="false">Cups <span>14</span></button>
+   <button class="filter" data-filter="swords" aria-pressed="false">Swords <span>14</span></button>
+   <button class="filter" data-filter="pentacles" aria-pressed="false">Pentacles <span>14</span></button>
+  </div>
+  <label class="search"><span class="sr-only">Search the deck</span><input id="search" type="search" placeholder="Search cards or keywords"></label>
+ </div>
+ <p id="library-count" class="library-count" aria-live="polite"></p>
+ <div class="library-grid" id="library-grid"></div>
+</section>
+
+<section class="section guide-section" id="guide" aria-labelledby="guide-title">
+ <div class="section-head"><div><p class="eyebrow">V · The Tradition</p><h2 id="guide-title">How to Read the Arcana</h2></div><p>A card’s meaning changes with its orientation, its position, and its neighbors. Read the whole spread before settling on any single card.</p></div>
+ <div class="guide-grid">
+  <article><span class="guide-symbol" aria-hidden="true">☉</span><h3>The Major Arcana</h3><p>The twenty-two numbered trumps, from the Fool’s beginning to the completion of the World, describe the larger forces and turning points of a life. This deck follows Waite’s order: Strength is VIII and Justice is XI.</p></article>
+  <article><span class="guide-symbol" aria-hidden="true">△</span><h3>The Four Suits</h3><p>Wands are Fire: will, action, and creativity. Cups are Water: emotion and relationship. Swords are Air: thought, speech, and conflict. Pentacles are Earth: work, the body, and material life. Pages, Knights, Queens, and Kings may represent people or qualities to embody.</p></article>
+  <article><span class="guide-symbol" aria-hidden="true">☾</span><h3>Reversals and Position</h3><p>A reversed card may weaken, delay, block, or turn inward the energy of the upright card. It is not always the simple opposite. Each position in the spread determines where and how that meaning applies.</p></article>
+  <article><span class="guide-symbol" aria-hidden="true">✧</span><h3>Stars and Numbers</h3><p>Astrological correspondences follow the Hermetic Order of the Golden Dawn. Cards Two through Ten govern the thirty-six decans of the zodiac; Ace through Ten correspond to the ten Sephiroth of the Tree of Life. Court cards follow Waite’s mounted Knights and enthroned Kings.</p></article>
+ </div>
+ <details class="method"><summary>About the shuffle, reversals, and daily card</summary>
+  <div><p>The full deck is shuffled with the Fisher–Yates algorithm using your browser’s cryptographic random number generator. Cutting moves the upper portion of the deck beneath the remainder. Every drawn card is removed, so no card can appear twice in one reading.</p>
+  <p>With reversals enabled, each card is independently assigned an upright or reversed orientation with equal probability. The daily card is saved in this browser for your local calendar day. Nothing you enter is sent to a server.</p>
+  <p>For the Celtic Cross, you may first set aside a significator to represent yourself or the question, as Waite describes. The first card then covers it. Past influences are placed on the left and approaching influences on the right, following the common modern arrangement.</p></div>
+ </details>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="footer-brand">ARS ARCANA</div>
+ <p>For reflection and study. The future shown in a spread is a tendency of the present course, not a fixed decree.</p>
+ <p>Illustrations by Pamela Colman Smith, published by William Rider &amp; Son, 1909. Public-domain images from <a href="https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck" target="_blank" rel="noopener">Wikimedia Commons</a>. Traditional meanings from A. E. Waite, <a href="https://www.gutenberg.org/ebooks/43548" target="_blank" rel="noopener">The Pictorial Key to the Tarot</a>, alongside modern Rider–Waite–Smith interpretation.</p>
+ <p><a href="assets/image-sources.json">Image sources</a> · <a href="#top">Return to the top ↑</a></p>
+</footer>
+
+<dialog id="card-dialog" aria-labelledby="dialog-title">
+ <div class="dialog-inner">
+  <button class="close" id="close-dialog" aria-label="Close card details">×</button>
+  <div id="dialog-content"></div>
+ </div>
+</dialog>
+</body>
+</html>
