@@ -11,14 +11,14 @@ window.TAROT_CARDS = [
   "letter": "Aleph",
   "keywords": [
    "Beginnings",
-   "spontaneity",
-   "freedom"
+   "Spontaneity",
+   "Freedom"
   ],
   "up": "A fresh journey stands open. Trust your curiosity and take the first step, while keeping your eyes on the edge of the cliff.",
   "revKeywords": [
    "Recklessness",
-   "carelessness",
-   "hesitation"
+   "Carelessness",
+   "Hesitation"
   ],
   "rev": "Impulsiveness or carelessness may spoil a beginning, or fear may keep you from taking a needed leap.",
   "numerology": "0 — Unlimited potential. The open possibility before a cycle begins.",
@@ -39,14 +39,14 @@ window.TAROT_CARDS = [
   "letter": "Beth",
   "keywords": [
    "Will",
-   "skill",
-   "manifestation"
+   "Skill",
+   "Manifestation"
   ],
   "up": "You have the tools and ability to turn intention into action. Focus your will, choose your words carefully, and put your resources to use.",
   "revKeywords": [
    "Manipulation",
-   "wasted talent",
-   "scattered will"
+   "Wasted talent",
+   "Scattered will"
   ],
   "rev": "Skill is being misused, concealed, or left undeveloped. Watch for manipulation and gather energy that has become scattered.",
   "numerology": "1 — Unity. Seed, initiative, and the origin of a new cycle.",
@@ -67,14 +67,14 @@ window.TAROT_CARDS = [
   "letter": "Gimel",
   "keywords": [
    "Intuition",
-   "mystery",
-   "silence"
+   "Mystery",
+   "Silence"
   ],
   "up": "Something remains hidden. Wait, listen, and trust inner knowledge; the answer will come through stillness rather than force.",
   "revKeywords": [
    "Ignored intuition",
-   "secrets",
-   "superficiality"
+   "Secrets",
+   "Superficiality"
   ],
   "rev": "You may be dismissing an inner voice or relying on appearances. Hidden matters can also be surfacing and asking to be examined.",
   "numerology": "2 — Duality. Pairing, polarity, balance, and the first choice.",
@@ -95,14 +95,14 @@ window.TAROT_CARDS = [
   "letter": "Daleth",
   "keywords": [
    "Abundance",
-   "fertility",
-   "nurture"
+   "Fertility",
+   "Nurture"
   ],
   "up": "Growth follows care and creative attention. Nurture the body, a relationship, or a project, and allow it to develop in its own time.",
   "revKeywords": [
    "Creative block",
-   "dependence",
-   "neglect"
+   "Dependence",
+   "Neglect"
   ],
   "rev": "Creative or nurturing energy is depleted or excessive. Restore care for yourself and consider where dependence has replaced growth.",
   "numerology": "3 — Growth. Synthesis, expression, and the first growth from two forces.",
@@ -123,14 +123,14 @@ window.TAROT_CARDS = [
   "letter": "Heh",
   "keywords": [
    "Authority",
-   "structure",
-   "stability"
+   "Structure",
+   "Stability"
   ],
   "up": "Establish order through clear boundaries, discipline, and responsible leadership. A firm foundation supports lasting results.",
   "revKeywords": [
    "Domination",
-   "rigidity",
-   "weak authority"
+   "Rigidity",
+   "Weak authority"
   ],
   "rev": "Authority has become controlling or is lacking altogether. Loosen rigid rules, or restore structure where discipline has failed.",
   "numerology": "4 — Stability. Structure, foundations, consolidation, and rest.",
@@ -151,14 +151,14 @@ window.TAROT_CARDS = [
   "letter": "Vav",
   "keywords": [
    "Tradition",
-   "teaching",
-   "shared belief"
+   "Teaching",
+   "Shared belief"
   ],
   "up": "Seek wisdom in an established tradition, a teacher, or a recognized institution. Shared values and formal commitments matter now.",
   "revKeywords": [
    "Unconventionality",
-   "dissent",
-   "rebellion"
+   "Dissent",
+   "Rebellion"
   ],
   "rev": "Question inherited rules and find a path that accords with your own conscience. This can mean independence or resistance to useful guidance.",
   "numerology": "5 — Challenge. Disruption, conflict, change, and necessary adjustment.",
@@ -179,14 +179,14 @@ window.TAROT_CARDS = [
   "letter": "Zayin",
   "keywords": [
    "Union",
-   "love",
-   "aligned choice"
+   "Love",
+   "Aligned choice"
   ],
   "up": "A meaningful union or choice requires honesty about your values. Choose what brings your desires and principles into harmony.",
   "revKeywords": [
    "Disharmony",
-   "misalignment",
-   "poor choices"
+   "Misalignment",
+   "Poor choices"
   ],
   "rev": "Values are out of balance, within yourself or between people. Revisit the choice and address what is creating disagreement.",
   "numerology": "6 — Harmony. Reciprocity, cooperation, balance, and restored harmony.",
@@ -207,14 +207,14 @@ window.TAROT_CARDS = [
   "letter": "Cheth",
   "keywords": [
    "Willpower",
-   "direction",
-   "triumph"
+   "Direction",
+   "Triumph"
   ],
   "up": "Opposing forces can be brought under one purpose. Proceed with determination and self-command toward a clearly chosen goal.",
   "revKeywords": [
    "Loss of direction",
-   "aggression",
-   "loss of control"
+   "Aggression",
+   "Loss of control"
   ],
   "rev": "Momentum has been lost or driven too hard. Regain control by reconciling conflicting aims before pushing onward.",
   "numerology": "7 — Assessment. Testing, desire, perseverance, and reflection.",
@@ -235,14 +235,14 @@ window.TAROT_CARDS = [
   "letter": "Teth",
   "keywords": [
    "Courage",
-   "patience",
-   "gentle mastery"
+   "Patience",
+   "Gentle mastery"
   ],
   "up": "Meet force with patience and compassion. Quiet self-possession will accomplish more than domination.",
   "revKeywords": [
    "Self-doubt",
-   "insecurity",
-   "raw emotion"
+   "Insecurity",
+   "Raw emotion"
   ],
   "rev": "Confidence is wavering, or anger and instinct are overtaking patience. Rebuild trust through small acts of self-control and kindness.",
   "numerology": "8 — Power in motion. Mastery, effort, organization, and directed energy.",
@@ -263,14 +263,14 @@ window.TAROT_CARDS = [
   "letter": "Yod",
   "keywords": [
    "Solitude",
-   "introspection",
-   "guidance"
+   "Introspection",
+   "Guidance"
   ],
   "up": "Withdraw from noise to examine the matter by your own light. Careful reflection, or a wise adviser, will show the next step.",
   "revKeywords": [
    "Isolation",
-   "loneliness",
-   "refusal of counsel"
+   "Loneliness",
+   "Refusal of counsel"
   ],
   "rev": "Solitude may have become isolation, or you may be avoiding necessary reflection. Reconnect with others and with your own inner counsel.",
   "numerology": "9 — Attainment. Culmination, near-completion, and the fruit of experience.",
@@ -291,14 +291,14 @@ window.TAROT_CARDS = [
   "letter": "Kaph",
   "keywords": [
    "Cycles",
-   "turning point",
-   "fortune"
+   "Turning point",
+   "Fortune"
   ],
   "up": "Circumstances are turning, and fortune favors movement. Recognize the larger cycle and adapt as events change.",
   "revKeywords": [
    "Setbacks",
-   "unwelcome change",
-   "resistance"
+   "Unwelcome change",
+   "Resistance"
   ],
   "rev": "A cycle is turning against expectation or feels stuck. Work with what you can control and remember that circumstances remain changeable.",
   "numerology": "10 → 1 — Unity. Seed, initiative, and the origin of a new cycle.",
@@ -319,14 +319,14 @@ window.TAROT_CARDS = [
   "letter": "Lamed",
   "keywords": [
    "Fairness",
-   "truth",
-   "accountability"
+   "Truth",
+   "Accountability"
   ],
   "up": "Weigh the facts and accept the consequences of choices. An honest, balanced decision restores equity.",
   "revKeywords": [
    "Unfairness",
-   "bias",
-   "dishonesty"
+   "Bias",
+   "Dishonesty"
   ],
   "rev": "Bias, incomplete facts, or avoidance of responsibility are distorting the matter. Seek an impartial account and correct the imbalance.",
   "numerology": "11 → 2 — Duality. Pairing, polarity, balance, and the first choice.",
@@ -347,14 +347,14 @@ window.TAROT_CARDS = [
   "letter": "Mem",
   "keywords": [
    "Surrender",
-   "pause",
-   "new perspective"
+   "Pause",
+   "New perspective"
   ],
   "up": "Progress comes through pausing. Release the need to control the outcome and consider the situation from an entirely different angle.",
   "revKeywords": [
    "Stalling",
-   "resistance",
-   "needless sacrifice"
+   "Resistance",
+   "Needless sacrifice"
   ],
   "rev": "A necessary release has become procrastination, or you are resisting a change of view. Ask whether the sacrifice still serves a purpose.",
   "numerology": "12 → 3 — Growth. Synthesis, expression, and the first growth from two forces.",
@@ -375,14 +375,14 @@ window.TAROT_CARDS = [
   "letter": "Nun",
   "keywords": [
    "Endings",
-   "transformation",
-   "rebirth"
+   "Transformation",
+   "Rebirth"
   ],
   "up": "An old chapter is closing so that another can begin. Release what has completed its course and allow transformation to proceed.",
   "revKeywords": [
    "Resistance to change",
-   "stagnation",
-   "slow release"
+   "Stagnation",
+   "Slow release"
   ],
   "rev": "You may be holding on to something that has ended, prolonging the transition. The change may also be unfolding gradually beneath the surface.",
   "numerology": "13 → 4 — Stability. Structure, foundations, consolidation, and rest.",
@@ -403,14 +403,14 @@ window.TAROT_CARDS = [
   "letter": "Samekh",
   "keywords": [
    "Moderation",
-   "harmony",
-   "healing"
+   "Harmony",
+   "Healing"
   ],
   "up": "Blend opposing needs with patience. Steady adjustment and moderation bring healing and restore balance.",
   "revKeywords": [
    "Excess",
-   "imbalance",
-   "discord"
+   "Imbalance",
+   "Discord"
   ],
   "rev": "Too much of one thing, or a lack of patience, has disturbed the balance. Return to moderation and reconcile competing priorities.",
   "numerology": "14 → 5 — Challenge. Disruption, conflict, change, and necessary adjustment.",
@@ -431,14 +431,14 @@ window.TAROT_CARDS = [
   "letter": "Ayin",
   "keywords": [
    "Attachment",
-   "temptation",
-   "bondage"
+   "Temptation",
+   "Bondage"
   ],
   "up": "Recognize an attachment, habit, or desire that restricts your freedom. The chains are loose enough to be lifted once they are seen.",
   "revKeywords": [
    "Liberation",
-   "release",
-   "confronting attachment"
+   "Release",
+   "Confronting attachment"
   ],
   "rev": "You are beginning to recognize and loosen a binding attachment. Freedom requires sustained honesty about what kept the pattern in place.",
   "numerology": "15 → 6 — Harmony. Reciprocity, cooperation, balance, and restored harmony.",
@@ -459,14 +459,14 @@ window.TAROT_CARDS = [
   "letter": "Peh",
   "keywords": [
    "Sudden upheaval",
-   "revelation",
-   "release"
+   "Revelation",
+   "Release"
   ],
   "up": "A sudden disruption breaks apart a structure built on unstable ground. What is revealed clears the way for a truer foundation.",
   "revKeywords": [
    "Delayed upheaval",
-   "fear of change",
-   "inner crisis"
+   "Fear of change",
+   "Inner crisis"
   ],
   "rev": "Disruption may be averted, delayed, or experienced inwardly. Address the underlying weakness rather than postponing a necessary change indefinitely.",
   "numerology": "16 → 7 — Assessment. Testing, desire, perseverance, and reflection.",
@@ -487,14 +487,14 @@ window.TAROT_CARDS = [
   "letter": "Tzaddi",
   "keywords": [
    "Hope",
-   "renewal",
-   "inspiration"
+   "Renewal",
+   "Inspiration"
   ],
   "up": "After difficulty, hope and calm return. Trust in gradual healing, renew your faith, and follow a quiet source of inspiration.",
   "revKeywords": [
    "Discouragement",
-   "lost faith",
-   "self-doubt"
+   "Lost faith",
+   "Self-doubt"
   ],
   "rev": "Hope feels distant and confidence has weakened. Restore small practices that reconnect you with meaning and trust.",
   "numerology": "17 → 8 — Power in motion. Mastery, effort, organization, and directed energy.",
@@ -515,14 +515,14 @@ window.TAROT_CARDS = [
   "letter": "Qoph",
   "keywords": [
    "Uncertainty",
-   "dreams",
-   "illusion"
+   "Dreams",
+   "Illusion"
   ],
   "up": "Not everything is as clear as it seems. Move cautiously through uncertainty, distinguish fear from intuition, and wait for hidden facts to emerge.",
   "revKeywords": [
    "Clarity emerging",
-   "released fear",
-   "confusion"
+   "Released fear",
+   "Confusion"
   ],
   "rev": "Mistakes and fears are beginning to clear, though some confusion may linger. Bring obscured matters into the open.",
   "numerology": "18 → 9 — Attainment. Culmination, near-completion, and the fruit of experience.",
@@ -543,14 +543,14 @@ window.TAROT_CARDS = [
   "letter": "Resh",
   "keywords": [
    "Joy",
-   "success",
-   "vitality"
+   "Success",
+   "Vitality"
   ],
   "up": "Clarity, warmth, and success illuminate the situation. Enjoy what is genuine and act with openness and confidence.",
   "revKeywords": [
    "Diminished joy",
-   "temporary cloud",
-   "delayed success"
+   "Temporary cloud",
+   "Delayed success"
   ],
   "rev": "The good remains, but it is muted or delayed. Let yourself recover confidence and recognize the progress already made.",
   "numerology": "19 → 1 — Unity. Seed, initiative, and the origin of a new cycle.",
@@ -571,14 +571,14 @@ window.TAROT_CARDS = [
   "letter": "Shin",
   "keywords": [
    "Awakening",
-   "reckoning",
-   "renewal"
+   "Reckoning",
+   "Renewal"
   ],
   "up": "A call to reassess your life invites absolution and renewal. Reflect on past choices, forgive what can be forgiven, and answer the call.",
   "revKeywords": [
    "Self-doubt",
-   "avoidance",
-   "harsh judgment"
+   "Avoidance",
+   "Harsh judgment"
   ],
   "rev": "Fear or self-criticism may prevent an honest reckoning. Consider the lesson again and decide how to move forward.",
   "numerology": "20 → 2 — Duality. Pairing, polarity, balance, and the first choice.",
@@ -599,14 +599,14 @@ window.TAROT_CARDS = [
   "letter": "Tav",
   "keywords": [
    "Completion",
-   "integration",
-   "fulfillment"
+   "Integration",
+   "Fulfillment"
   ],
   "up": "A cycle reaches completion and its parts come together. Celebrate the achievement; the end of this journey can open another.",
   "revKeywords": [
    "Incompletion",
-   "delays",
-   "lack of closure"
+   "Delays",
+   "Lack of closure"
   ],
   "rev": "The cycle is nearly complete, but something remains unfinished. Attend to the last details before moving on.",
   "numerology": "21 → 3 — Growth. Synthesis, expression, and the first growth from two forces.",
@@ -628,14 +628,14 @@ window.TAROT_CARDS = [
   "title": "Root of the Powers of Fire",
   "keywords": [
    "Inspiration",
-   "initiative",
-   "creation"
+   "Initiative",
+   "Creation"
   ],
   "up": "A spark of creative energy offers a beginning. Act on the enthusiasm and give the new idea room to grow.",
   "revKeywords": [
    "Delays",
-   "lost motivation",
-   "hesitation"
+   "Lost motivation",
+   "Hesitation"
   ],
   "rev": "The initial spark is weak, delayed, or misdirected. Reconnect with what first inspired the undertaking.",
   "numerology": "1 — Unity, Kether (Crown). Seed, initiative, and the origin of a new cycle.",
@@ -657,14 +657,14 @@ window.TAROT_CARDS = [
   "title": "Dominion",
   "keywords": [
    "Planning",
-   "discovery",
-   "decisions"
+   "Discovery",
+   "Decisions"
   ],
   "up": "You stand between familiar ground and a wider horizon. Plan ahead and decide how far you are willing to venture.",
   "revKeywords": [
    "Fear of the unknown",
-   "indecision",
-   "poor planning"
+   "Indecision",
+   "Poor planning"
   ],
   "rev": "Uncertainty or fear keeps a plan from advancing. Reconsider your aims and make a definite choice.",
   "numerology": "2 — Duality, Chokmah (Wisdom). Pairing, polarity, balance, and the first choice.",
@@ -686,14 +686,14 @@ window.TAROT_CARDS = [
   "title": "Established Strength",
   "keywords": [
    "Expansion",
-   "foresight",
-   "progress"
+   "Foresight",
+   "Progress"
   ],
   "up": "Earlier efforts are beginning to bear fruit. Look beyond present limits and prepare for further expansion.",
   "revKeywords": [
    "Delays",
-   "limited vision",
-   "setbacks"
+   "Limited vision",
+   "Setbacks"
   ],
   "rev": "Expected progress is slower than hoped. Adjust the plan and address obstacles to expansion.",
   "numerology": "3 — Growth, Binah (Understanding). Synthesis, expression, and the first growth from two forces.",
@@ -715,14 +715,14 @@ window.TAROT_CARDS = [
   "title": "Perfected Work",
   "keywords": [
    "Celebration",
-   "homecoming",
-   "stability"
+   "Homecoming",
+   "Stability"
   ],
   "up": "A milestone deserves celebration. Enjoy fellowship, harmony, and the security of a home or established foundation.",
   "revKeywords": [
    "Unsettled home",
-   "postponed celebration",
-   "tension"
+   "Postponed celebration",
+   "Tension"
   ],
   "rev": "A celebration is delayed or domestic harmony is unsettled. Strengthen the foundations before moving to the next stage.",
   "numerology": "4 — Stability, Chesed (Mercy). Structure, foundations, consolidation, and rest.",
@@ -744,14 +744,14 @@ window.TAROT_CARDS = [
   "title": "Strife",
   "keywords": [
    "Competition",
-   "conflict",
-   "striving"
+   "Conflict",
+   "Striving"
   ],
   "up": "Competing efforts create friction. Use disagreement constructively and decide which struggles are worth your energy.",
   "revKeywords": [
    "Resolution",
-   "avoided conflict",
-   "inner conflict"
+   "Avoided conflict",
+   "Inner conflict"
   ],
   "rev": "Strife may be subsiding, or disagreement may be driven underground. Resolve differences openly.",
   "numerology": "5 — Challenge, Geburah (Severity). Disruption, conflict, change, and necessary adjustment.",
@@ -773,14 +773,14 @@ window.TAROT_CARDS = [
   "title": "Victory",
   "keywords": [
    "Victory",
-   "recognition",
-   "success"
+   "Recognition",
+   "Success"
   ],
   "up": "Your efforts earn recognition and public success. Accept the victory with confidence and acknowledge those who helped.",
   "revKeywords": [
    "Setback",
-   "ego",
-   "lack of recognition"
+   "Ego",
+   "Lack of recognition"
   ],
   "rev": "Recognition is delayed or a victory feels hollow. Measure success by your own values rather than by approval alone.",
   "numerology": "6 — Harmony, Tiphareth (Beauty). Reciprocity, cooperation, balance, and restored harmony.",
@@ -802,14 +802,14 @@ window.TAROT_CARDS = [
   "title": "Valour",
   "keywords": [
    "Defense",
-   "perseverance",
-   "conviction"
+   "Perseverance",
+   "Conviction"
   ],
   "up": "You hold an advantageous position but must defend it. Stand by your principles and meet the challenge with courage.",
   "revKeywords": [
    "Overwhelm",
-   "yielding",
-   "exhaustion"
+   "Yielding",
+   "Exhaustion"
   ],
   "rev": "Defending your ground has become exhausting. Decide whether to reinforce your position or choose a different battle.",
   "numerology": "7 — Assessment, Netzach (Victory). Testing, desire, perseverance, and reflection.",
@@ -831,14 +831,14 @@ window.TAROT_CARDS = [
   "title": "Swiftness",
   "keywords": [
    "Swift action",
-   "movement",
-   "news"
+   "Movement",
+   "News"
   ],
   "up": "Events accelerate and messages travel quickly. Prepare to respond while momentum carries the matter forward.",
   "revKeywords": [
    "Delays",
-   "frustration",
-   "haste"
+   "Frustration",
+   "Haste"
   ],
   "rev": "Movement is delayed or disorganized. Slow down enough to correct miscommunication and restore direction.",
   "numerology": "8 — Power in motion, Hod (Splendor). Mastery, effort, organization, and directed energy.",
@@ -860,14 +860,14 @@ window.TAROT_CARDS = [
   "title": "Great Strength",
   "keywords": [
    "Resilience",
-   "persistence",
-   "last stand"
+   "Persistence",
+   "Last stand"
   ],
   "up": "You are tired but close to the end. Maintain your boundaries and draw on the strength gained through previous trials.",
   "revKeywords": [
    "Exhaustion",
-   "defensiveness",
-   "burnout"
+   "Defensiveness",
+   "Burnout"
   ],
   "rev": "Continued struggle has drained your reserves. Rest, lower unnecessary defenses, or seek help before continuing.",
   "numerology": "9 — Attainment, Yesod (Foundation). Culmination, near-completion, and the fruit of experience.",
@@ -889,14 +889,14 @@ window.TAROT_CARDS = [
   "title": "Oppression",
   "keywords": [
    "Burden",
-   "responsibility",
-   "strain"
+   "Responsibility",
+   "Strain"
   ],
   "up": "Responsibility has become a heavy load. Carry only what is necessary and share the work where possible.",
   "revKeywords": [
    "Release",
-   "delegation",
-   "collapse"
+   "Delegation",
+   "Collapse"
   ],
   "rev": "A burden may finally be set down, or it has become unsustainable. Delegate, simplify, and release excess obligations.",
   "numerology": "10 — Completion, Malkuth (Kingdom). The end of a cycle, fulfillment, and transition into another.",
@@ -918,14 +918,14 @@ window.TAROT_CARDS = [
   "title": "Earth of Fire · Golden Dawn Princess",
   "keywords": [
    "Exploration",
-   "enthusiasm",
-   "messages"
+   "Enthusiasm",
+   "Messages"
   ],
   "up": "News or an idea awakens curiosity. Explore it with enthusiasm and remain open to learning.",
   "revKeywords": [
    "Lack of direction",
-   "bad news",
-   "indecision"
+   "Bad news",
+   "Indecision"
   ],
   "rev": "Enthusiasm is scattered or news is disappointing. Give the idea a clear direction before committing.",
   "numerology": "11 — Court rank 1 of 4; reduces to 2, duality. Messenger, student, and the first appearance of the suit’s energy.",
@@ -947,14 +947,14 @@ window.TAROT_CARDS = [
   "title": "Fire of Fire · Golden Dawn King (mounted)",
   "keywords": [
    "Adventure",
-   "action",
-   "boldness"
+   "Action",
+   "Boldness"
   ],
   "up": "Energy calls for movement and adventure. Pursue the opportunity boldly, with enough preparation to sustain the journey.",
   "revKeywords": [
    "Impulsiveness",
-   "frustration",
-   "discord"
+   "Frustration",
+   "Discord"
   ],
   "rev": "Haste, frustration, or impulsive action interrupts progress. Direct the energy before charging ahead.",
   "numerology": "12 — Court rank 2 of 4; reduces to 3, growth. Pursuit, movement, and the active expression of the suit.",
@@ -976,14 +976,14 @@ window.TAROT_CARDS = [
   "title": "Water of Fire · Golden Dawn Queen",
   "keywords": [
    "Confidence",
-   "warmth",
-   "independence"
+   "Warmth",
+   "Independence"
   ],
   "up": "Meet the situation with warmth, courage, and self-assurance. Your confidence encourages others as well as yourself.",
   "revKeywords": [
    "Jealousy",
-   "insecurity",
-   "self-doubt"
+   "Insecurity",
+   "Self-doubt"
   ],
   "rev": "Insecurity or jealousy undermines confidence. Return your attention to your own strengths and generous nature.",
   "numerology": "13 — Court rank 3 of 4; reduces to 4, stability. Inward, receptive mastery of the suit.",
@@ -1005,14 +1005,14 @@ window.TAROT_CARDS = [
   "title": "Air of Fire · Golden Dawn Prince",
   "keywords": [
    "Vision",
-   "leadership",
-   "honor"
+   "Leadership",
+   "Honor"
   ],
   "up": "Lead through a clear vision and honest action. Inspire others by combining enterprise with integrity.",
   "revKeywords": [
    "Impulsiveness",
-   "severity",
-   "high expectations"
+   "Severity",
+   "High expectations"
   ],
   "rev": "Leadership may become domineering, harsh, or impulsive. Temper strong demands with patience and listening.",
   "numerology": "14 — Court rank 4 of 4; reduces to 5, challenge. Outward authority and command of the suit.",
@@ -1034,14 +1034,14 @@ window.TAROT_CARDS = [
   "title": "Root of the Powers of Water",
   "keywords": [
    "New love",
-   "intuition",
-   "emotional opening"
+   "Intuition",
+   "Emotional opening"
   ],
   "up": "A new emotional beginning overflows with feeling. Open yourself to love, compassion, or creative inspiration.",
   "revKeywords": [
    "Blocked emotions",
-   "emptiness",
-   "repressed feelings"
+   "Emptiness",
+   "Repressed feelings"
   ],
   "rev": "Feelings are withheld or overflowing without direction. Attend to your emotional needs and restore healthy openness.",
   "numerology": "1 — Unity, Kether (Crown). Seed, initiative, and the origin of a new cycle.",
@@ -1063,14 +1063,14 @@ window.TAROT_CARDS = [
   "title": "Love",
   "keywords": [
    "Partnership",
-   "mutual attraction",
-   "union"
+   "Mutual attraction",
+   "Union"
   ],
   "up": "Mutual respect and attraction support a partnership. Reciprocity between equals strengthens the bond.",
   "revKeywords": [
    "Imbalance",
-   "separation",
-   "distrust"
+   "Separation",
+   "Distrust"
   ],
   "rev": "A relationship or partnership is out of balance. Address unmet needs and determine whether reciprocity can be restored.",
   "numerology": "2 — Duality, Chokmah (Wisdom). Pairing, polarity, balance, and the first choice.",
@@ -1092,14 +1092,14 @@ window.TAROT_CARDS = [
   "title": "Abundance",
   "keywords": [
    "Friendship",
-   "celebration",
-   "community"
+   "Celebration",
+   "Community"
   ],
   "up": "Share happiness with friends and companions. Fellowship and mutual support give reason to celebrate.",
   "revKeywords": [
    "Excess",
-   "gossip",
-   "social tension"
+   "Gossip",
+   "Social tension"
   ],
   "rev": "Celebration may become excessive, or friction may disturb a group. Restore consideration and moderation among friends.",
   "numerology": "3 — Growth, Binah (Understanding). Synthesis, expression, and the first growth from two forces.",
@@ -1121,14 +1121,14 @@ window.TAROT_CARDS = [
   "title": "Blended Pleasure",
   "keywords": [
    "Contemplation",
-   "apathy",
-   "reevaluation"
+   "Apathy",
+   "Reevaluation"
   ],
   "up": "Discontent or contemplation makes present offerings seem unappealing. Look again; a new opportunity may be within reach.",
   "revKeywords": [
    "Renewed interest",
-   "awareness",
-   "acceptance"
+   "Awareness",
+   "Acceptance"
   ],
   "rev": "Apathy is lifting and you can recognize possibilities previously overlooked. Accept what genuinely renews you.",
   "numerology": "4 — Stability, Chesed (Mercy). Structure, foundations, consolidation, and rest.",
@@ -1150,14 +1150,14 @@ window.TAROT_CARDS = [
   "title": "Loss in Pleasure",
   "keywords": [
    "Grief",
-   "loss",
-   "regret"
+   "Loss",
+   "Regret"
   ],
   "up": "Loss deserves to be mourned. While acknowledging what has spilled away, remember that some cups remain standing.",
   "revKeywords": [
    "Acceptance",
-   "forgiveness",
-   "recovery"
+   "Forgiveness",
+   "Recovery"
   ],
   "rev": "Grief begins to ease as acceptance and forgiveness become possible. Turn gradually toward what remains.",
   "numerology": "5 — Challenge, Geburah (Severity). Disruption, conflict, change, and necessary adjustment.",
@@ -1179,13 +1179,13 @@ window.TAROT_CARDS = [
   "title": "Pleasure",
   "keywords": [
    "Nostalgia",
-   "childhood",
-   "innocence"
+   "Childhood",
+   "Innocence"
   ],
   "up": "Memories and familiar kindness return. Revisit the past with affection, and take from it what still nourishes the present.",
   "revKeywords": [
    "Living in the past",
-   "moving forward"
+   "Moving forward"
   ],
   "rev": "Idealizing the past may prevent progress, or old matters can now be released. Bring useful memories forward without remaining there.",
   "numerology": "6 — Harmony, Tiphareth (Beauty). Reciprocity, cooperation, balance, and restored harmony.",
@@ -1207,14 +1207,14 @@ window.TAROT_CARDS = [
   "title": "Illusionary Success",
   "keywords": [
    "Choices",
-   "fantasy",
-   "illusion"
+   "Fantasy",
+   "Illusion"
   ],
   "up": "Many possibilities appear, some more substantial than others. Distinguish realistic aims from wishful thinking before choosing.",
   "revKeywords": [
    "Clarity",
-   "commitment",
-   "disillusionment"
+   "Commitment",
+   "Disillusionment"
   ],
   "rev": "Illusions fall away and a clearer choice becomes possible. Commit to an aim grounded in reality.",
   "numerology": "7 — Assessment, Netzach (Victory). Testing, desire, perseverance, and reflection.",
@@ -1236,14 +1236,14 @@ window.TAROT_CARDS = [
   "title": "Indolence",
   "keywords": [
    "Walking away",
-   "seeking deeper meaning",
-   "withdrawal"
+   "Seeking deeper meaning",
+   "Withdrawal"
   ],
   "up": "What once satisfied no longer fulfills you. Leave behind what has lost its meaning in search of a deeper purpose.",
   "revKeywords": [
    "Fear of leaving",
-   "aimlessness",
-   "returning"
+   "Aimlessness",
+   "Returning"
   ],
   "rev": "Fear may keep you in an unfulfilling situation, or departure may lack direction. Clarify what would truly satisfy you.",
   "numerology": "8 — Power in motion, Hod (Splendor). Mastery, effort, organization, and directed energy.",
@@ -1265,14 +1265,14 @@ window.TAROT_CARDS = [
   "title": "Material Happiness",
   "keywords": [
    "Contentment",
-   "satisfaction",
-   "wishes fulfilled"
+   "Satisfaction",
+   "Wishes fulfilled"
   ],
   "up": "A wish is fulfilled and satisfaction is deserved. Enjoy the result while remaining aware of the difference between pleasure and lasting fulfillment.",
   "revKeywords": [
    "Dissatisfaction",
-   "indulgence",
-   "inner emptiness"
+   "Indulgence",
+   "Inner emptiness"
   ],
   "rev": "An achieved desire leaves you less satisfied than expected, or pleasure has become excess. Reconsider what contentment means to you.",
   "numerology": "9 — Attainment, Yesod (Foundation). Culmination, near-completion, and the fruit of experience.",
@@ -1294,14 +1294,14 @@ window.TAROT_CARDS = [
   "title": "Perfected Success",
   "keywords": [
    "Harmony",
-   "family",
-   "emotional fulfillment"
+   "Family",
+   "Emotional fulfillment"
   ],
   "up": "Emotional harmony and lasting bonds bring fulfillment. Cherish shared values and the sense of belonging they create.",
   "revKeywords": [
    "Domestic discord",
-   "broken ideals",
-   "disconnection"
+   "Broken ideals",
+   "Disconnection"
   ],
   "rev": "Relationships or family expectations fall short of the hoped-for harmony. Speak honestly about differences and repair what can be repaired.",
   "numerology": "10 — Completion, Malkuth (Kingdom). The end of a cycle, fulfillment, and transition into another.",
@@ -1323,14 +1323,14 @@ window.TAROT_CARDS = [
   "title": "Earth of Water · Golden Dawn Princess",
   "keywords": [
    "Emotional message",
-   "sensitivity",
-   "creative offer"
+   "Sensitivity",
+   "Creative offer"
   ],
   "up": "A gentle message, offer, or creative feeling arrives. Receive it with openness and respond sincerely.",
   "revKeywords": [
    "Emotional immaturity",
-   "blocked creativity",
-   "escapism"
+   "Blocked creativity",
+   "Escapism"
   ],
   "rev": "Sensitivity may lead to withdrawal or impulsive reactions. Express feelings clearly and attend to them directly.",
   "numerology": "11 — Court rank 1 of 4; reduces to 2, duality. Messenger, student, and the first appearance of the suit’s energy.",
@@ -1352,14 +1352,14 @@ window.TAROT_CARDS = [
   "title": "Fire of Water · Golden Dawn King (mounted)",
   "keywords": [
    "Romance",
-   "charm",
-   "invitation"
+   "Charm",
+   "Invitation"
   ],
   "up": "An invitation or romantic gesture approaches with grace. Follow the heart, while checking that the promise is sincere.",
   "revKeywords": [
    "Moodiness",
-   "unrealistic promises",
-   "jealousy"
+   "Unrealistic promises",
+   "Jealousy"
   ],
   "rev": "Charm may conceal inconsistency or unrealistic ideals. Look for steady action behind attractive words.",
   "numerology": "12 — Court rank 2 of 4; reduces to 3, growth. Pursuit, movement, and the active expression of the suit.",
@@ -1381,14 +1381,14 @@ window.TAROT_CARDS = [
   "title": "Water of Water · Golden Dawn Queen",
   "keywords": [
    "Compassion",
-   "empathy",
-   "intuition"
+   "Empathy",
+   "Intuition"
   ],
   "up": "Respond with compassion and emotional understanding. Trust your intuition while maintaining your own boundaries.",
   "revKeywords": [
    "Emotional dependence",
-   "overwhelm",
-   "insecurity"
+   "Overwhelm",
+   "Insecurity"
   ],
   "rev": "Taking on too much of others' emotion can overwhelm you. Restore boundaries and care for your own feelings.",
   "numerology": "13 — Court rank 3 of 4; reduces to 4, stability. Inward, receptive mastery of the suit.",
@@ -1410,14 +1410,14 @@ window.TAROT_CARDS = [
   "title": "Air of Water · Golden Dawn Prince",
   "keywords": [
    "Emotional balance",
-   "diplomacy",
-   "compassion"
+   "Diplomacy",
+   "Compassion"
   ],
   "up": "Remain calm and compassionate amid strong feelings. Mature emotional control allows wise and generous counsel.",
   "revKeywords": [
    "Emotional suppression",
-   "manipulation",
-   "volatility"
+   "Manipulation",
+   "Volatility"
   ],
   "rev": "Emotions are suppressed or used to influence others. Acknowledge them honestly and restore emotional balance.",
   "numerology": "14 — Court rank 4 of 4; reduces to 5, challenge. Outward authority and command of the suit.",
@@ -1439,14 +1439,14 @@ window.TAROT_CARDS = [
   "title": "Root of the Powers of Air",
   "keywords": [
    "Clarity",
-   "truth",
-   "breakthrough"
+   "Truth",
+   "Breakthrough"
   ],
   "up": "A clear thought cuts through confusion. Use reason and honest communication to make a decisive judgment.",
   "revKeywords": [
    "Confusion",
-   "misjudgment",
-   "harsh words"
+   "Misjudgment",
+   "Harsh words"
   ],
   "rev": "Clarity is clouded, or truth is expressed destructively. Reexamine the facts and temper your words.",
   "numerology": "1 — Unity, Kether (Crown). Seed, initiative, and the origin of a new cycle.",
@@ -1468,14 +1468,14 @@ window.TAROT_CARDS = [
   "title": "Peace Restored",
   "keywords": [
    "Stalemate",
-   "indecision",
-   "truce"
+   "Indecision",
+   "Truce"
   ],
   "up": "A difficult choice has produced a stalemate. Avoidance may preserve a temporary peace, but the decision still needs attention.",
   "revKeywords": [
    "Information overload",
-   "release",
-   "decision"
+   "Release",
+   "Decision"
   ],
   "rev": "Avoided information comes to light, sometimes overwhelmingly. Remove the blindfold and make the decision step by step.",
   "numerology": "2 — Duality, Chokmah (Wisdom). Pairing, polarity, balance, and the first choice.",
@@ -1497,14 +1497,14 @@ window.TAROT_CARDS = [
   "title": "Sorrow",
   "keywords": [
    "Heartbreak",
-   "sorrow",
-   "painful truth"
+   "Sorrow",
+   "Painful truth"
   ],
   "up": "A painful truth brings sorrow. Acknowledge the hurt honestly; naming it is the beginning of healing.",
   "revKeywords": [
    "Recovery",
-   "forgiveness",
-   "releasing pain"
+   "Forgiveness",
+   "Releasing pain"
   ],
   "rev": "The pain of heartbreak begins to subside. Forgiveness and time allow the wound to heal.",
   "numerology": "3 — Growth, Binah (Understanding). Synthesis, expression, and the first growth from two forces.",
@@ -1526,14 +1526,14 @@ window.TAROT_CARDS = [
   "title": "Rest from Strife",
   "keywords": [
    "Rest",
-   "recovery",
-   "contemplation"
+   "Recovery",
+   "Contemplation"
   ],
   "up": "Rest and contemplation are necessary for recovery. Set the struggle aside for a while and restore your strength.",
   "revKeywords": [
    "Renewed activity",
-   "restlessness",
-   "burnout"
+   "Restlessness",
+   "Burnout"
   ],
   "rev": "Rest has ended or has been insufficient. Return to activity carefully, ensuring that recovery is complete.",
   "numerology": "4 — Stability, Chesed (Mercy). Structure, foundations, consolidation, and rest.",
@@ -1555,14 +1555,14 @@ window.TAROT_CARDS = [
   "title": "Defeat",
   "keywords": [
    "Conflict",
-   "defeat",
-   "hollow victory"
+   "Defeat",
+   "Hollow victory"
   ],
   "up": "Winning through conflict may cost more than it gains. Consider whether the dispute is worth its damage to others.",
   "revKeywords": [
    "Reconciliation",
-   "remorse",
-   "lingering resentment"
+   "Remorse",
+   "Lingering resentment"
   ],
   "rev": "Conflict may be ending in reconciliation or regret. Repair harm and avoid repeating the same struggle.",
   "numerology": "5 — Challenge, Geburah (Severity). Disruption, conflict, change, and necessary adjustment.",
@@ -1584,14 +1584,14 @@ window.TAROT_CARDS = [
   "title": "Earned Success",
   "keywords": [
    "Transition",
-   "passage",
-   "leaving trouble"
+   "Passage",
+   "Leaving trouble"
   ],
   "up": "You are moving away from difficulty toward calmer waters. Carry forward only what is needed for the journey.",
   "revKeywords": [
    "Unfinished transition",
-   "resistance",
-   "stuck"
+   "Resistance",
+   "Stuck"
   ],
   "rev": "The passage is delayed or unresolved matters hold you back. Address what remains before attempting to move on.",
   "numerology": "6 — Harmony, Tiphareth (Beauty). Reciprocity, cooperation, balance, and restored harmony.",
@@ -1613,14 +1613,14 @@ window.TAROT_CARDS = [
   "title": "Unstable Effort",
   "keywords": [
    "Strategy",
-   "stealth",
-   "deception"
+   "Stealth",
+   "Deception"
   ],
   "up": "Strategy and discretion are at work, but concealment may cross into dishonesty. Act carefully and examine motives.",
   "revKeywords": [
    "Confession",
-   "exposure",
-   "coming clean"
+   "Exposure",
+   "Coming clean"
   ],
   "rev": "A secret comes to light or conscience prompts confession. Honesty offers a way to restore trust.",
   "numerology": "7 — Assessment, Netzach (Victory). Testing, desire, perseverance, and reflection.",
@@ -1642,14 +1642,14 @@ window.TAROT_CARDS = [
   "title": "Shortened Force",
   "keywords": [
    "Restriction",
-   "fear",
-   "self-limitation"
+   "Fear",
+   "Self-limitation"
   ],
   "up": "You feel trapped by circumstances or beliefs. Many of the restraints are less fixed than they appear; examine which can be removed.",
   "revKeywords": [
    "Freedom",
-   "new perspective",
-   "self-acceptance"
+   "New perspective",
+   "Self-acceptance"
   ],
   "rev": "Limiting beliefs begin to loosen. Use your renewed freedom to take the first step out of the situation.",
   "numerology": "8 — Power in motion, Hod (Splendor). Mastery, effort, organization, and directed energy.",
@@ -1671,14 +1671,14 @@ window.TAROT_CARDS = [
   "title": "Despair and Cruelty",
   "keywords": [
    "Anxiety",
-   "worry",
-   "sleeplessness"
+   "Worry",
+   "Sleeplessness"
   ],
   "up": "Worry and fear weigh on the mind, especially in solitude. Separate what is known from what anxiety imagines, and seek support.",
   "revKeywords": [
    "Relief",
-   "hope",
-   "releasing fear"
+   "Hope",
+   "Releasing fear"
   ],
   "rev": "Anxiety begins to lessen, or its cause becomes easier to face. Continue seeking perspective and support.",
   "numerology": "9 — Attainment, Yesod (Foundation). Culmination, near-completion, and the fruit of experience.",
@@ -1700,14 +1700,14 @@ window.TAROT_CARDS = [
   "title": "Ruin",
   "keywords": [
    "Painful ending",
-   "betrayal",
-   "rock bottom"
+   "Betrayal",
+   "Rock bottom"
   ],
   "up": "A painful cycle has reached its end. The worst has passed; beyond this ending, a new beginning is possible.",
   "revKeywords": [
    "Recovery",
-   "regeneration",
-   "resisting an ending"
+   "Regeneration",
+   "Resisting an ending"
   ],
   "rev": "Recovery starts after a difficult ending. Let the finished cycle remain closed and rebuild gradually.",
   "numerology": "10 — Completion, Malkuth (Kingdom). The end of a cycle, fulfillment, and transition into another.",
@@ -1729,14 +1729,14 @@ window.TAROT_CARDS = [
   "title": "Earth of Air · Golden Dawn Princess",
   "keywords": [
    "Curiosity",
-   "vigilance",
-   "communication"
+   "Vigilance",
+   "Communication"
   ],
   "up": "Gather information and ask precise questions. Alert observation and honest speech will serve you now.",
   "revKeywords": [
    "Gossip",
-   "scattered thoughts",
-   "careless words"
+   "Scattered thoughts",
+   "Careless words"
   ],
   "rev": "Information may be unreliable or words poorly chosen. Verify what you hear before speaking or acting.",
   "numerology": "11 — Court rank 1 of 4; reduces to 2, duality. Messenger, student, and the first appearance of the suit’s energy.",
@@ -1758,14 +1758,14 @@ window.TAROT_CARDS = [
   "title": "Fire of Air · Golden Dawn King (mounted)",
   "keywords": [
    "Ambition",
-   "assertiveness",
-   "quick action"
+   "Assertiveness",
+   "Quick action"
   ],
   "up": "Pursue your objective with determination and direct speech. Keep thought and action aligned so haste does not cause harm.",
   "revKeywords": [
    "Recklessness",
-   "aggression",
-   "scattered force"
+   "Aggression",
+   "Scattered force"
   ],
   "rev": "Speed and aggression override judgment. Pause, consider consequences, and choose your words with care.",
   "numerology": "12 — Court rank 2 of 4; reduces to 3, growth. Pursuit, movement, and the active expression of the suit.",
@@ -1787,14 +1787,14 @@ window.TAROT_CARDS = [
   "title": "Water of Air · Golden Dawn Queen",
   "keywords": [
    "Independence",
-   "discernment",
-   "clear boundaries"
+   "Discernment",
+   "Clear boundaries"
   ],
   "up": "See the matter clearly and set honest boundaries. Experience allows compassion without sacrificing discernment.",
   "revKeywords": [
    "Coldness",
-   "bitterness",
-   "harsh criticism"
+   "Bitterness",
+   "Harsh criticism"
   ],
   "rev": "Discernment hardens into coldness or criticism. Reconsider whether past hurt is shaping your judgment.",
   "numerology": "13 — Court rank 3 of 4; reduces to 4, stability. Inward, receptive mastery of the suit.",
@@ -1816,14 +1816,14 @@ window.TAROT_CARDS = [
   "title": "Air of Air · Golden Dawn Prince",
   "keywords": [
    "Intellect",
-   "authority",
-   "truth"
+   "Authority",
+   "Truth"
   ],
   "up": "Make decisions through reason, ethics, and clear judgment. Communicate the truth fairly and take responsibility for it.",
   "revKeywords": [
    "Abuse of power",
-   "manipulation",
-   "cruelty"
+   "Manipulation",
+   "Cruelty"
   ],
   "rev": "Authority or argument is being used unfairly. Apply the same standards to yourself and listen to other perspectives.",
   "numerology": "14 — Court rank 4 of 4; reduces to 5, challenge. Outward authority and command of the suit.",
@@ -1845,14 +1845,14 @@ window.TAROT_CARDS = [
   "title": "Root of the Powers of Earth",
   "keywords": [
    "Opportunity",
-   "prosperity",
-   "manifestation"
+   "Prosperity",
+   "Manifestation"
   ],
   "up": "A tangible opportunity offers the seed of prosperity. Give it practical attention and build on it steadily.",
   "revKeywords": [
    "Missed opportunity",
-   "poor planning",
-   "financial delay"
+   "Poor planning",
+   "Financial delay"
   ],
   "rev": "A material opportunity is delayed, overlooked, or poorly managed. Reassess resources and planning.",
   "numerology": "1 — Unity, Kether (Crown). Seed, initiative, and the origin of a new cycle.",
@@ -1874,14 +1874,14 @@ window.TAROT_CARDS = [
   "title": "Harmonious Change",
   "keywords": [
    "Balance",
-   "adaptability",
-   "priorities"
+   "Adaptability",
+   "Priorities"
   ],
   "up": "Several demands require flexible attention. Adapt to changing circumstances and keep priorities in motion.",
   "revKeywords": [
    "Overwhelm",
-   "disorganization",
-   "imbalance"
+   "Disorganization",
+   "Imbalance"
   ],
   "rev": "Too many obligations disrupt your balance. Reduce commitments and reorganize priorities.",
   "numerology": "2 — Duality, Chokmah (Wisdom). Pairing, polarity, balance, and the first choice.",
@@ -1903,14 +1903,14 @@ window.TAROT_CARDS = [
   "title": "Material Works",
   "keywords": [
    "Teamwork",
-   "craftsmanship",
-   "collaboration"
+   "Craftsmanship",
+   "Collaboration"
   ],
   "up": "Skilled work improves through collaboration. Share expertise and recognize the contribution of each person.",
   "revKeywords": [
    "Poor teamwork",
-   "disorganization",
-   "low standards"
+   "Disorganization",
+   "Low standards"
   ],
   "rev": "Collaboration or workmanship falls short. Clarify roles, standards, and mutual expectations.",
   "numerology": "3 — Growth, Binah (Understanding). Synthesis, expression, and the first growth from two forces.",
@@ -1932,14 +1932,14 @@ window.TAROT_CARDS = [
   "title": "Earthly Power",
   "keywords": [
    "Security",
-   "conservation",
-   "control"
+   "Conservation",
+   "Control"
   ],
   "up": "Protecting resources provides security. Keep a sensible hold on what you have without closing yourself to circulation.",
   "revKeywords": [
    "Generosity",
-   "possessiveness",
-   "financial carelessness"
+   "Possessiveness",
+   "Financial carelessness"
   ],
   "rev": "Control may be loosening into generosity or into reckless spending. Alternatively, excessive clinging creates strain.",
   "numerology": "4 — Stability, Chesed (Mercy). Structure, foundations, consolidation, and rest.",
@@ -1961,14 +1961,14 @@ window.TAROT_CARDS = [
   "title": "Material Trouble",
   "keywords": [
    "Hardship",
-   "isolation",
-   "insecurity"
+   "Isolation",
+   "Insecurity"
   ],
   "up": "Material or emotional hardship creates a feeling of exclusion. Seek help; shelter and support may be closer than they appear.",
   "revKeywords": [
    "Recovery",
-   "renewed support",
-   "improvement"
+   "Renewed support",
+   "Improvement"
   ],
   "rev": "Hardship begins to ease as help arrives or circumstances improve. Accept support and rebuild security.",
   "numerology": "5 — Challenge, Geburah (Severity). Disruption, conflict, change, and necessary adjustment.",
@@ -1990,14 +1990,14 @@ window.TAROT_CARDS = [
   "title": "Material Success",
   "keywords": [
    "Generosity",
-   "giving",
-   "reciprocity"
+   "Giving",
+   "Reciprocity"
   ],
   "up": "Resources pass between giver and receiver. Offer or accept help with fairness, keeping the exchange balanced.",
   "revKeywords": [
    "Unequal exchange",
-   "strings attached",
-   "debt"
+   "Strings attached",
+   "Debt"
   ],
   "rev": "Giving and receiving are unbalanced. Examine obligations, motives, and the fairness of the exchange.",
   "numerology": "6 — Harmony, Tiphareth (Beauty). Reciprocity, cooperation, balance, and restored harmony.",
@@ -2019,14 +2019,14 @@ window.TAROT_CARDS = [
   "title": "Success Unfulfilled",
   "keywords": [
    "Patience",
-   "investment",
-   "assessment"
+   "Investment",
+   "Assessment"
   ],
   "up": "The results of patient work are developing but not yet ready to harvest. Assess your investment and continue tending it.",
   "revKeywords": [
    "Impatience",
-   "wasted effort",
-   "low return"
+   "Wasted effort",
+   "Low return"
   ],
   "rev": "Effort brings less return than expected, or impatience disrupts growth. Decide whether to persist, adjust, or redirect your labor.",
   "numerology": "7 — Assessment, Netzach (Victory). Testing, desire, perseverance, and reflection.",
@@ -2048,14 +2048,14 @@ window.TAROT_CARDS = [
   "title": "Prudence",
   "keywords": [
    "Apprenticeship",
-   "diligence",
-   "mastery"
+   "Diligence",
+   "Mastery"
   ],
   "up": "Repeated practice develops skill. Commit to careful work and learn from each detail.",
   "revKeywords": [
    "Perfectionism",
-   "poor quality",
-   "lack of motivation"
+   "Poor quality",
+   "Lack of motivation"
   ],
   "rev": "Work becomes careless, monotonous, or trapped in perfectionism. Restore purpose and attention to the craft.",
   "numerology": "8 — Power in motion, Hod (Splendor). Mastery, effort, organization, and directed energy.",
@@ -2077,14 +2077,14 @@ window.TAROT_CARDS = [
   "title": "Material Gain",
   "keywords": [
    "Independence",
-   "abundance",
-   "self-reliance"
+   "Abundance",
+   "Self-reliance"
   ],
   "up": "Discipline and self-reliance have produced comfort. Enjoy the fruits of your work and the independence they provide.",
   "revKeywords": [
    "Dependence",
-   "overspending",
-   "fragile security"
+   "Overspending",
+   "Fragile security"
   ],
   "rev": "Financial or personal independence feels less secure. Review your resources and avoid relying too heavily on appearances.",
   "numerology": "9 — Attainment, Yesod (Foundation). Culmination, near-completion, and the fruit of experience.",
@@ -2106,14 +2106,14 @@ window.TAROT_CARDS = [
   "title": "Wealth",
   "keywords": [
    "Legacy",
-   "family wealth",
-   "lasting security"
+   "Family wealth",
+   "Lasting security"
   ],
   "up": "Long-term security rests on family, tradition, and shared resources. Consider what you inherit and what you will leave behind.",
   "revKeywords": [
    "Family disputes",
-   "financial instability",
-   "legacy issues"
+   "Financial instability",
+   "Legacy issues"
   ],
   "rev": "Disputes or instability affect family resources and long-term plans. Address underlying issues to preserve what matters.",
   "numerology": "10 — Completion, Malkuth (Kingdom). The end of a cycle, fulfillment, and transition into another.",
@@ -2135,14 +2135,14 @@ window.TAROT_CARDS = [
   "title": "Earth of Earth · Golden Dawn Princess",
   "keywords": [
    "Study",
-   "practical opportunity",
-   "diligence"
+   "Practical opportunity",
+   "Diligence"
   ],
   "up": "A practical opportunity invites study and careful beginnings. Learn the necessary skills and lay a sound foundation.",
   "revKeywords": [
    "Procrastination",
-   "lack of progress",
-   "poor planning"
+   "Lack of progress",
+   "Poor planning"
   ],
   "rev": "Practical plans stall through distraction or insufficient preparation. Return to a manageable learning step.",
   "numerology": "11 — Court rank 1 of 4; reduces to 2, duality. Messenger, student, and the first appearance of the suit’s energy.",
@@ -2164,14 +2164,14 @@ window.TAROT_CARDS = [
   "title": "Fire of Earth · Golden Dawn King (mounted)",
   "keywords": [
    "Reliability",
-   "routine",
-   "perseverance"
+   "Routine",
+   "Perseverance"
   ],
   "up": "Steady, dependable effort moves the matter forward. Patience and routine are more useful here than speed.",
   "revKeywords": [
    "Stagnation",
-   "stubbornness",
-   "boredom"
+   "Stubbornness",
+   "Boredom"
   ],
   "rev": "Routine has become stagnation, or obligations are being neglected. Renew the work by changing an ineffective habit.",
   "numerology": "12 — Court rank 2 of 4; reduces to 3, growth. Pursuit, movement, and the active expression of the suit.",
@@ -2193,14 +2193,14 @@ window.TAROT_CARDS = [
   "title": "Water of Earth · Golden Dawn Queen",
   "keywords": [
    "Nurturing",
-   "practical care",
-   "resourcefulness"
+   "Practical care",
+   "Resourcefulness"
   ],
   "up": "Provide comfort through practical care for yourself, your home, and others. Manage resources with generosity and good sense.",
   "revKeywords": [
    "Self-neglect",
-   "imbalance",
-   "smothering care"
+   "Imbalance",
+   "Smothering care"
   ],
   "rev": "Care for others may leave your own needs neglected, or domestic matters feel unbalanced. Restore practical care in both directions.",
   "numerology": "13 — Court rank 3 of 4; reduces to 4, stability. Inward, receptive mastery of the suit.",
@@ -2222,14 +2222,14 @@ window.TAROT_CARDS = [
   "title": "Air of Earth · Golden Dawn Prince",
   "keywords": [
    "Wealth",
-   "discipline",
-   "leadership"
+   "Discipline",
+   "Leadership"
   ],
   "up": "Experience and disciplined management create lasting abundance. Use material success responsibly to support others.",
   "revKeywords": [
    "Greed",
-   "stubbornness",
-   "materialism"
+   "Stubbornness",
+   "Materialism"
   ],
   "rev": "Concern with status or control overshadows responsible stewardship. Reconsider how success affects others.",
   "numerology": "14 — Court rank 4 of 4; reduces to 5, challenge. Outward authority and command of the suit.",

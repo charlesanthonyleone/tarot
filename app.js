@@ -20,7 +20,7 @@ const NUMBERS = {
  6:['Harmony','reciprocity, cooperation, and recovery of balance'],
  7:['Assessment','testing, perseverance, and reflection on the way forward'],
  8:['Focused power','effort, mastery, and the direction of energy'],
- 9:['Attainment','attainment and the experience gathered near the end of a cycle'],
+ 9:['Attainment','completion and the experience gathered near the end of a cycle'],
  10:['Completion','the culmination of a cycle and the transition beyond it']
 };
 const SPREADS = {
@@ -176,13 +176,13 @@ function buildBoard(){
  $('#preparation').hidden=true;$('#spread-area').hidden=false;
  $('#to-reading').hidden=true;$('#new-reading').hidden=true;$('#skip').hidden=false;
  const board=$('#board');board.className='board board-'+state.spread;
- board.innerHTML=SPREADS[state.spread].positions.map((p,i)=>state.spread==='celtic'&&i===1?'':'<div class="placeholder ph-'+(i+1)+'" aria-hidden="true"><span>'+(i+1)+'</span></div>').join('')+(state.spread==='celtic'?'<div class="staff-divider" aria-hidden="true"></div>':'');
+ board.innerHTML=SPREADS[state.spread].positions.map((p,i)=>state.spread==='celtic'&&i===1?'':'<div class="placeholder ph-'+(i+1)+'" aria-hidden="true"><span>'+(i+1)+'</span></div>').join('')+(state.spread==='celtic'?'<div class="staff-divider" aria-hidden="true"><span>The Staff · positions 7–10</span></div>':'');
  const sig=$('#significator-display');sig.hidden=!state.significator;
  if(state.significator){const c=byId[state.significator];sig.innerHTML='<img src="'+img(c,true)+'" alt=""><div><strong>Significator: '+esc(c.name)+'</strong><p>Set aside before drawing to represent you or your question. The first card covers the significator.</p></div>';}
  updateCounts();
 }
 function placeCard(i,animate=true){
- const board=$('#board');board.insertAdjacentHTML('beforeend',cardMarkup(state.draws[i],i));
+ const board=$('#board');const ph=board.querySelector('.ph-'+(i+1));if(ph&&state.spread!=='celtic')ph.outerHTML=cardMarkup(state.draws[i],i);else board.insertAdjacentHTML('beforeend',cardMarkup(state.draws[i],i));
  const slot=board.querySelector('.slot[data-index="'+i+'"]');
  if(animate&&!reduced.matches){
   slot.querySelector('.spread-card').animate([
